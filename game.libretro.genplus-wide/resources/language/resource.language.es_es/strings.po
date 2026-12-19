@@ -467,7 +467,7 @@ msgstr "Cambia las opciones de relación de aspecto, recorte de imagen, filtros 
 
 msgctxt "#30112"
 msgid "Choose the preferred content aspect ratio. This will only apply when RetroArch's aspect ratio is set to 'Core provided' in the Video settings."
-msgstr "Elige la relación de aspecto preferida del contenido. Solo se aplica cuando la relación de aspecto de RetroArch está configurada como 'Proporcionada por el Núcleo' en los ajustes de Vídeo."
+msgstr "Permite elegir la relación de aspecto preferida del contenido. Solo se aplica cuando la relación de aspecto de RetroArch está configurada como 'Proporcionada por el núcleo' en los ajustes de Vídeo."
 
 msgctxt "#30113"
 msgid "Enable this to display the overscan regions at the top/bottom and/or left/right of the screen. These would normally be hidden by the bezel around the edge of a standard-definition television."
